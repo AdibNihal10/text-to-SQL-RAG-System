@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command *)",
+      "PowerShell(Get-Process *)",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(curl *)",
+      "Bash(pkill -f \"streamlit run\")",
+      "Bash(python *)",
+      "PowerShell(Get-NetTCPConnection *)"
+    ]
+  }
+}
